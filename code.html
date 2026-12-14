@@ -1,0 +1,980 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atelier Kora — Hairstyles, Pricing &amp; Consultation</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#973318',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B84A2D',
+        'light-on-primary-container': '#FFECE8',
+        'light-secondary': '#39665E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B9EADE',
+        'light-on-secondary-container': '#3D6B62',
+        'light-tertiary': '#005E6F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00788E',
+        'light-on-tertiary-container': '#D9F6FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F5',
+        'light-on-background': '#1C1C1A',
+        'light-surface': '#FCF9F5',
+        'light-surface-dim': '#DCDAD6',
+        'light-surface-bright': '#FCF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EF',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E5E2DE',
+        'light-on-surface': '#1C1C1A',
+        'light-surface-variant': '#FBDCD4',
+        'light-on-surface-variant': '#57423C',
+        'light-outline': '#8B716B',
+        'light-outline-variant': '#DEC0B8',
+        'light-inverse-surface': '#31302E',
+        'light-inverse-on-surface': '#F3F0EC',
+        'light-inverse-primary': '#FFB4A1',
+        'dark-primary': '#FFB4A1',
+        'dark-on-primary': '#611300',
+        'dark-primary-container': '#B84A2D',
+        'dark-on-primary-container': '#FFECE8',
+        'dark-secondary': '#A0D0C5',
+        'dark-on-secondary': '#013730',
+        'dark-secondary-container': '#1F4E46',
+        'dark-on-secondary-container': '#8FBEB4',
+        'dark-tertiary': '#7CD3EB',
+        'dark-on-tertiary': '#003641',
+        'dark-tertiary-container': '#00788E',
+        'dark-on-tertiary-container': '#D9F6FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131311',
+        'dark-on-background': '#E5E2DE',
+        'dark-surface': '#131311',
+        'dark-surface-dim': '#131311',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C1A',
+        'dark-surface-container': '#20201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DE',
+        'dark-surface-variant': '#57423C',
+        'dark-on-surface-variant': '#DEC0B8',
+        'dark-outline': '#A68B84',
+        'dark-outline-variant': '#57423C',
+        'dark-inverse-surface': '#E5E2DE',
+        'dark-inverse-on-surface': '#31302E',
+        'dark-inverse-primary': '#A43C20',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Poppins:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-surface-variant selection:text-light-on-surface">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 border-b border-light-outline-variant bg-light-surface">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 md:px-gutter-lg">
+        <a href="#top" class="flex items-center gap-2.5 text-light-on-surface">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_cut</span>
+          </span>
+          <span class="font-headline text-headline-md tracking-tight" data-design-text-token="headline-md">Atelier Kora</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-6">
+          <a href="#trending" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Trending</span>
+          </a>
+          <a href="#catalog" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Styles &amp; Prices</span>
+          </a>
+          <a href="#compare" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Compare</span>
+          </a>
+          <a href="#consultation" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Consultation</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="openConsultationModal(&#39;General Style Consultation&#39;)" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary px-3.5 py-2 md:px-5 md:py-2.5 text-light-on-primary font-body text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary shrink-0">
+            <span class="hidden sm:inline-block material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-lg">Book Consultation</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 pb-24">
+
+      <!-- Compact Editorial Hero -->
+      <section class="border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-4 py-10 md:grid-cols-12 md:px-gutter-lg md:py-section">
+          <div class="md:col-span-7 flex flex-col gap-5">
+            <div class="inline-flex w-fit items-center gap-1.5 rounded-full bg-light-secondary-container px-3.5 py-1.5 text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+              <span class="font-body text-label-sm" data-design-text-token="label-sm">Transparent pricing &amp; prep checklists</span>
+            </div>
+
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              Find your next hairstyle, its exact price, and what to bring.
+            </h1>
+
+            <p class="max-w-prose font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Browse available protective styles, cuts, color, and installs with upfront rates, required hair materials, seasonal trends, and side-by-side comparisons before you book a chair.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="openConsultationModal(&#39;General Style Consultation&#39;)" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary px-6 py-3 text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Book Consultation</span>
+              </button>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#catalog" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-6 py-3 text-light-on-surface font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span data-design-text-token="label-lg">Explore Styles &amp; Prices</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Featured Spotlight -->
+          <div class="md:col-span-5">
+            <!-- COMPONENT: card-featured -->
+            <article data-component-id="card-featured" data-component-type="card" data-component-variant="elevated" class="overflow-hidden rounded-xl border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
+              <div class="relative aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBr66jIaIG2Qe7zLUb3SCysDccg0S2jY3s7gVc4Wn5AYsLLZfdEbVCX_4cF0Hr5tBjLSgMA4kD0sl6bK8sTKXtcWa4_LGryY1_av871_eYkBt71md6YgLz0SaexPYXwr-TwgCEcM5Qp5xE3lcE8M8iNCxQP6wlliR1hfQu421TqFk_nrHuRes1rlgBWfqGreLp2RLeYBjUAf5xQyabuhuanKK_0EIloCW7uhCzrAGHaBiaipcp7jXc7g1J-" alt="Boho Knotless Braids with soft curly human-hair tendrils" class="h-full w-full object-cover">
+              </div>
+              <div class="p-5">
+                <div class="mb-2 flex items-center justify-between gap-3">
+                  <span class="inline-flex items-center gap-1 rounded-full bg-light-surface-variant px-3 py-1 font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+                    #1 Trending This Month
+                  </span>
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$240 · 4.5 hrs</span>
+                </div>
+                <h2 class="font-title text-title-lg text-light-on-surface mb-1" data-design-text-token="title-lg">Boho Knotless Braids</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Needs: 4 packs pre-stretched braiding hair (24&#34;) + 2 bundles human bulk curl.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trending Hairstyles Spotlight -->
+      <section id="trending" class="mx-auto max-w-7xl px-4 py-10 md:px-gutter-lg md:py-section">
+        <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Trending hairstyles right now
+            </h2>
+            <p class="mt-1 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Most requested looks this season, paired with starting rates and quick comparison.
+            </p>
+          </div>
+          <a href="#compare" class="inline-flex items-center gap-1.5 font-body text-label-lg text-light-primary hover:underline">
+            <span data-design-text-token="label-lg">Jump to comparison</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-3 items-stretch">
+          <!-- Trending 1 -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex h-full flex-col justify-between overflow-hidden rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-4 shadow-sm">
+            <div>
+              <div class="mb-3 aspect-[4/3] w-full overflow-hidden rounded-md bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBr66jIaIG2Qe7zLUb3SCysDccg0S2jY3s7gVc4Wn5AYsLLZfdEbVCX_4cF0Hr5tBjLSgMA4kD0sl6bK8sTKXtcWa4_LGryY1_av871_eYkBt71md6YgLz0SaexPYXwr-TwgCEcM5Qp5xE3lcE8M8iNCxQP6wlliR1hfQu421TqFk_nrHuRes1rlgBWfqGreLp2RLeYBjUAf5xQyabuhuanKK_0EIloCW7uhCzrAGHaBiaipcp7jXc7g1J-" alt="Boho Knotless Braids" class="h-full w-full object-cover">
+              </div>
+              <div class="mb-2 flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1 rounded-full bg-light-secondary-container px-3 py-1 font-body text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">trending_up</span>
+                  <span>Most Booked</span>
+                </span>
+                <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$240</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface mb-1" data-design-text-token="title-md">Boho Knotless Braids</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Featherlight tension-free braids finished with loose human-hair curls. Lasts 6–8 weeks.
+              </p>
+            </div>
+            <div class="mt-4 flex items-center justify-between gap-2 border-t border-light-outline-variant pt-3">
+              <button type="button" onclick="toggleCompare(&#39;boho-knotless&#39;)" data-compare-btn="boho-knotless" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant px-3.5 py-1.5 font-body text-label-sm text-light-on-surface hover:bg-light-surface-container-low">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">compare_arrows</span>
+                <span data-design-text-token="label-sm">Compare</span>
+              </button>
+              <button type="button" onclick="openConsultationModal(&#39;Boho Knotless Braids&#39;)" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary px-4 py-1.5 font-body text-label-sm text-light-on-primary hover:bg-light-primary-container">
+                <span data-design-text-token="label-sm">Book Consultation</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Trending 2 -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex h-full flex-col justify-between overflow-hidden rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-4 shadow-sm">
+            <div>
+              <div class="mb-3 aspect-[4/3] w-full overflow-hidden rounded-md bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB2J-EJSfCOoaOc9tQfXYgx37JiR6gP0nTZF7gD-b5Y6TUOQ6SthODplvomPjVKYjvG6z_8jhZ85S3SmUEzPmkqsWLi5K_UbHKWMNY0EEAzCRh_34DDN0LqMaIx_yXb_MxB37vsd-t55lJpr4jM5KhFkXX0LD37UmqksZgOfLQUHDXTIGu4tTQl-SwtjhAFFE9HlnNyFrU7_p5I4QwMlYMnMKlmutOpLDylrdDPQhyRCfj-Ntr3qXA1sWSxjHFpdQ" alt="Copper Balayage and Layers" class="h-full w-full object-cover">
+              </div>
+              <div class="mb-2 flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1 rounded-full bg-light-secondary-container px-3 py-1 font-body text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">auto_awesome</span>
+                  <span>Seasonal Color</span>
+                </span>
+                <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$210</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface mb-1" data-design-text-token="title-md">Copper Balayage &amp; Layers</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Hand-painted dimensional terracotta tones with soft face-framing layers. Lasts 10–12 weeks.
+              </p>
+            </div>
+            <div class="mt-4 flex items-center justify-between gap-2 border-t border-light-outline-variant pt-3">
+              <button type="button" onclick="toggleCompare(&#39;copper-balayage&#39;)" data-compare-btn="copper-balayage" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant px-3.5 py-1.5 font-body text-label-sm text-light-on-surface hover:bg-light-surface-container-low">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">compare_arrows</span>
+                <span data-design-text-token="label-sm">Compare</span>
+              </button>
+              <button type="button" onclick="openConsultationModal(&#39;Copper Balayage &amp; Layers&#39;)" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary px-4 py-1.5 font-body text-label-sm text-light-on-primary hover:bg-light-primary-container">
+                <span data-design-text-token="label-sm">Book Consultation</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Trending 3 -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex h-full flex-col justify-between overflow-hidden rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-4 shadow-sm">
+            <div>
+              <div class="mb-3 aspect-[4/3] w-full overflow-hidden rounded-md bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwbvUCUPZQ8BpqMIPw0UXHZcFZWnaCko64GO-9FoZMtNaQCQAKZBekmSjg1vTjiwpmXsrjTP1tiXbiidOIb6UMj9jzLKFG-wid6zV50dNe3SqKpGLJ_ZU7AxnrrF9Nh5K2aJcocckGW5KOhMdqZUAdrpDiye9s6vlO91hmp_uVHa7jSYi8dir2jBN-v6nBmXtXojB3_XKGI6VC0jLgWv5RZQ_DCEC20iAGxBaxMtttRn1BPbw99Rl9QoM" alt="Silk Press and Precision Trim" class="h-full w-full object-cover">
+              </div>
+              <div class="mb-2 flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1 rounded-full bg-light-secondary-container px-3 py-1 font-body text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">bolt</span>
+                  <span>Express Favorite</span>
+                </span>
+                <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$95</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface mb-1" data-design-text-token="title-md">Silk Press &amp; Precision Trim</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Steam hydration wash, tension blow-dry, ceramic press, and split-end dusting. Lasts 2–3 weeks.
+              </p>
+            </div>
+            <div class="mt-4 flex items-center justify-between gap-2 border-t border-light-outline-variant pt-3">
+              <button type="button" onclick="toggleCompare(&#39;silk-press&#39;)" data-compare-btn="silk-press" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant px-3.5 py-1.5 font-body text-label-sm text-light-on-surface hover:bg-light-surface-container-low">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">compare_arrows</span>
+                <span data-design-text-token="label-sm">Compare</span>
+              </button>
+              <button type="button" onclick="openConsultationModal(&#39;Silk Press &amp; Precision Trim&#39;)" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary px-4 py-1.5 font-body text-label-sm text-light-on-primary hover:bg-light-primary-container">
+                <span data-design-text-token="label-sm">Book Consultation</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Available Hairstyles, Prices & Materials Catalog -->
+      <section id="catalog" class="border-t border-light-outline-variant bg-light-surface-container-low">
+        <div class="mx-auto max-w-7xl px-4 py-10 md:px-gutter-lg md:py-section">
+          <div class="mb-6 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+            <div>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Available hairstyles, prices &amp; materials
+              </h2>
+              <p class="mt-1 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Filter by service category to see transparent pricing and the exact hair or care materials needed.
+              </p>
+            </div>
+
+            <!-- Category Filter Chips -->
+            <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter hairstyles by category">
+              <!-- COMPONENT: chip-filter-selected -->
+              <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" data-filter="all" onclick="filterStyles(&#39;all&#39;, this)" class="filter-chip inline-flex items-center gap-1.5 rounded-full bg-light-primary px-4 py-2 text-light-on-primary font-body text-label-sm transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-sm">All Styles</span>
+              </button>
+
+              <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter="braids" onclick="filterStyles(&#39;braids&#39;, this)" class="filter-chip inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2 text-light-on-surface font-body text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span data-design-text-token="label-sm">Braids &amp; Locs</span>
+              </button>
+
+              <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter="color" onclick="filterStyles(&#39;color&#39;, this)" class="filter-chip inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2 text-light-on-surface font-body text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span data-design-text-token="label-sm">Cuts &amp; Color</span>
+              </button>
+
+              <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter="wigs" onclick="filterStyles(&#39;wigs&#39;, this)" class="filter-chip inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2 text-light-on-surface font-body text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span data-design-text-token="label-sm">Wigs &amp; Installs</span>
+              </button>
+
+              <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-filter="natural" onclick="filterStyles(&#39;natural&#39;, this)" class="filter-chip inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2 text-light-on-surface font-body text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span data-design-text-token="label-sm">Natural &amp; Silk Press</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Style Cards Grid -->
+          <div id="style-grid" class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 items-stretch">
+
+            <!-- Card 1: Boho Knotless Braids -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="braids" class="style-card flex h-full flex-col justify-between rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-5 transition-colors duration-state-change ease-state-change hover:border-light-outline">
+              <div>
+                <div class="mb-4 aspect-[4/3] w-full overflow-hidden rounded-md bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBr66jIaIG2Qe7zLUb3SCysDccg0S2jY3s7gVc4Wn5AYsLLZfdEbVCX_4cF0Hr5tBjLSgMA4kD0sl6bK8sTKXtcWa4_LGryY1_av871_eYkBt71md6YgLz0SaexPYXwr-TwgCEcM5Qp5xE3lcE8M8iNCxQP6wlliR1hfQu421TqFk_nrHuRes1rlgBWfqGreLp2RLeYBjUAf5xQyabuhuanKK_0EIloCW7uhCzrAGHaBiaipcp7jXc7g1J-" alt="Boho Knotless Braids" class="h-full w-full object-cover">
+                </div>
+                <header class="mb-3 flex items-start justify-between gap-3">
+                  <div>
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Boho Knotless Braids</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Waist length · 4.5 hrs</p>
+                  </div>
+                  <span class="shrink-0 font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$240</span>
+                </header>
+                <div class="mb-4 rounded-md bg-light-surface-container-low p-3.5">
+                  <div class="mb-1.5 flex items-center gap-1.5 text-light-on-surface">
+                    <span class="material-symbols-outlined text-body-md text-light-secondary" aria-hidden="true">inventory_2</span>
+                    <span class="font-body text-label-sm" data-design-text-token="label-sm">Materials you will need</span>
+                  </div>
+                  <ul class="space-y-1 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    <li>• 4 packs pre-stretched braiding hair (24&#34;)</li>
+                    <li>• 2 bundles 100% human bulk curl (18&#34;)</li>
+                    <li>• Shine &amp; Jam braiding gel + foam mousse</li>
+                  </ul>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between gap-3 border-t border-light-outline-variant pt-3">
+                <button type="button" onclick="toggleCompare(&#39;boho-knotless&#39;)" data-compare-btn="boho-knotless" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant px-4 py-2 font-body text-label-sm text-light-on-surface hover:bg-light-surface-container-low">
+                  <span data-design-text-token="label-sm">Compare</span>
+                </button>
+                <button type="button" onclick="openConsultationModal(&#39;Boho Knotless Braids&#39;)" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary px-4 py-2 font-body text-label-sm text-light-on-primary hover:bg-light-primary-container">
+                  <span data-design-text-token="label-sm">Book Consultation</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 2: Silk Press & Precision Trim -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="natural" class="style-card flex h-full flex-col justify-between rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-5 transition-colors duration-state-change ease-state-change hover:border-light-outline">
+              <div>
+                <div class="mb-4 aspect-[4/3] w-full overflow-hidden rounded-md bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwbvUCUPZQ8BpqMIPw0UXHZcFZWnaCko64GO-9FoZMtNaQCQAKZBekmSjg1vTjiwpmXsrjTP1tiXbiidOIb6UMj9jzLKFG-wid6zV50dNe3SqKpGLJ_ZU7AxnrrF9Nh5K2aJcocckGW5KOhMdqZUAdrpDiye9s6vlO91hmp_uVHa7jSYi8dir2jBN-v6nBmXtXojB3_XKGI6VC0jLgWv5RZQ_DCEC20iAGxBaxMtttRn1BPbw99Rl9QoM" alt="Silk Press and Precision Trim" class="h-full w-full object-cover">
+                </div>
+                <header class="mb-3 flex items-start justify-between gap-3">
+                  <div>
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Silk Press &amp; Trim</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Natural hair · 90 mins</p>
+                  </div>
+                  <span class="shrink-0 font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$95</span>
+                </header>
+                <div class="mb-4 rounded-md bg-light-surface-container-low p-3.5">
+                  <div class="mb-1.5 flex items-center gap-1.5 text-light-on-surface">
+                    <span class="material-symbols-outlined text-body-md text-light-secondary" aria-hidden="true">inventory_2</span>
+                    <span class="font-body text-label-sm" data-design-text-token="label-sm">Materials you will need</span>
+                  </div>
+                  <ul class="space-y-1 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    <li>• All thermal shields &amp; steam mask included</li>
+                    <li>• Silk wrap scarf for post-appointment care</li>
+                    <li>• Arrive with hair detangled in 4 sections</li>
+                  </ul>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between gap-3 border-t border-light-outline-variant pt-3">
+                <button type="button" onclick="toggleCompare(&#39;silk-press&#39;)" data-compare-btn="silk-press" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant px-4 py-2 font-body text-label-sm text-light-on-surface hover:bg-light-surface-container-low">
+                  <span data-design-text-token="label-sm">Compare</span>
+                </button>
+                <button type="button" onclick="openConsultationModal(&#39;Silk Press &amp; Precision Trim&#39;)" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary px-4 py-2 font-body text-label-sm text-light-on-primary hover:bg-light-primary-container">
+                  <span data-design-text-token="label-sm">Book Consultation</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 3: Copper Balayage & Layers -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="color" class="style-card flex h-full flex-col justify-between rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-5 transition-colors duration-state-change ease-state-change hover:border-light-outline">
+              <div>
+                <div class="mb-4 aspect-[4/3] w-full overflow-hidden rounded-md bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB2J-EJSfCOoaOc9tQfXYgx37JiR6gP0nTZF7gD-b5Y6TUOQ6SthODplvomPjVKYjvG6z_8jhZ85S3SmUEzPmkqsWLi5K_UbHKWMNY0EEAzCRh_34DDN0LqMaIx_yXb_MxB37vsd-t55lJpr4jM5KhFkXX0LD37UmqksZgOfLQUHDXTIGu4tTQl-SwtjhAFFE9HlnNyFrU7_p5I4QwMlYMnMKlmutOpLDylrdDPQhyRCfj-Ntr3qXA1sWSxjHFpdQ" alt="Copper Balayage and Layers" class="h-full w-full object-cover">
+                </div>
+                <header class="mb-3 flex items-start justify-between gap-3">
+                  <div>
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Copper Balayage</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Color + cut · 3 hrs</p>
+                  </div>
+                  <span class="shrink-0 font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$210</span>
+                </header>
+                <div class="mb-4 rounded-md bg-light-surface-container-low p-3.5">
+                  <div class="mb-1.5 flex items-center gap-1.5 text-light-on-surface">
+                    <span class="material-symbols-outlined text-body-md text-light-secondary" aria-hidden="true">inventory_2</span>
+                    <span class="font-body text-label-sm" data-design-text-token="label-sm">Materials you will need</span>
+                  </div>
+                  <ul class="space-y-1 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    <li>• Bond-builder &amp; custom gloss included</li>
+                    <li>• Color-safe sulfate-free shampoo at home</li>
+                    <li>• Bring 2–3 tone reference photos</li>
+                  </ul>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between gap-3 border-t border-light-outline-variant pt-3">
+                <button type="button" onclick="toggleCompare(&#39;copper-balayage&#39;)" data-compare-btn="copper-balayage" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant px-4 py-2 font-body text-label-sm text-light-on-surface hover:bg-light-surface-container-low">
+                  <span data-design-text-token="label-sm">Compare</span>
+                </button>
+                <button type="button" onclick="openConsultationModal(&#39;Copper Balayage &amp; Layers&#39;)" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary px-4 py-2 font-body text-label-sm text-light-on-primary hover:bg-light-primary-container">
+                  <span data-design-text-token="label-sm">Book Consultation</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 4: Distressed Butterfly Locs -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="braids" class="style-card flex h-full flex-col justify-between rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-5 transition-colors duration-state-change ease-state-change hover:border-light-outline">
+              <div>
+                <div class="mb-4 aspect-[4/3] w-full overflow-hidden rounded-md bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBLWtQhIp3nr8fVsaOmeH_4lU947lRigyOuBfXbwlFgsgE5Q9qtXyC6A45tivsNbzsatiJfjq_mHS5emEZTrVG2eAnd98lqROZWoXfO2bBxuUjFNql5oJ1N2f0c0_fDL2gcQb0uYWmGX5ZlVOyVMUfyjXoTvsoQcU8pGgf3F3tfwztptPkQF-Sz6bEC1j6Tw_D3ZrYQEVysnYM5ooIUFOk8y4afj376C2vq69xuFiKQUsN23Db2jakmtFH1IXw" alt="Distressed Butterfly Locs" class="h-full w-full object-cover">
+                </div>
+                <header class="mb-3 flex items-start justify-between gap-3">
+                  <div>
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Butterfly Locs</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Shoulder length · 3.5 hrs</p>
+                  </div>
+                  <span class="shrink-0 font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$195</span>
+                </header>
+                <div class="mb-4 rounded-md bg-light-surface-container-low p-3.5">
+                  <div class="mb-1.5 flex items-center gap-1.5 text-light-on-surface">
+                    <span class="material-symbols-outlined text-body-md text-light-secondary" aria-hidden="true">inventory_2</span>
+                    <span class="font-body text-label-sm" data-design-text-token="label-sm">Materials you will need</span>
+                  </div>
+                  <ul class="space-y-1 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    <li>• 6 packs water wave crochet hair (18&#34;)</li>
+                    <li>• 2 packs pre-stretched braiding hair</li>
+                    <li>• Lightweight scalp oil &amp; edge control</li>
+                  </ul>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between gap-3 border-t border-light-outline-variant pt-3">
+                <button type="button" onclick="toggleCompare(&#39;butterfly-locs&#39;)" data-compare-btn="butterfly-locs" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant px-4 py-2 font-body text-label-sm text-light-on-surface hover:bg-light-surface-container-low">
+                  <span data-design-text-token="label-sm">Compare</span>
+                </button>
+                <button type="button" onclick="openConsultationModal(&#39;Distressed Butterfly Locs&#39;)" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary px-4 py-2 font-body text-label-sm text-light-on-primary hover:bg-light-primary-container">
+                  <span data-design-text-token="label-sm">Book Consultation</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 5: HD Lace Frontal Wig Install -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="wigs" class="style-card flex h-full flex-col justify-between rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-5 transition-colors duration-state-change ease-state-change hover:border-light-outline">
+              <div>
+                <div class="mb-4 aspect-[4/3] w-full overflow-hidden rounded-md bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCoEzqGB19dfV2pgxp9UX2-FM5dERIm6LNI65E_5lW8v56F7rlkPca3M4p6Ud7kD2ov5oOTFBDKcadldDN0LND-vjwpQ-Fi5UvUtZTwFxUEvR3MANEkNcLGiepZflSnnlfaBAmuPGNVAC7HaXNXr_FNAAq_v-RB23I8FREoCiNef7RhR_klrb3muFI0L7JZoMZEmeENNBks7PW716nRVHJ2NF01RlvJEA6q3QeklQe4tb60vMHEfN_2Red5-tKtc1M" alt="HD Lace Frontal Wig Install" class="h-full w-full object-cover">
+                </div>
+                <header class="mb-3 flex items-start justify-between gap-3">
+                  <div>
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">HD Lace Wig Install</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Braid-down + melt · 2.5 hrs</p>
+                  </div>
+                  <span class="shrink-0 font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$175</span>
+                </header>
+                <div class="mb-4 rounded-md bg-light-surface-container-low p-3.5">
+                  <div class="mb-1.5 flex items-center gap-1.5 text-light-on-surface">
+                    <span class="material-symbols-outlined text-body-md text-light-secondary" aria-hidden="true">inventory_2</span>
+                    <span class="font-body text-label-sm" data-design-text-token="label-sm">Materials you will need</span>
+                  </div>
+                  <ul class="space-y-1 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    <li>• 13x4 or 13x6 HD lace wig (drop off 48 hrs prior)</li>
+                    <li>• 2 skin-tone nylon wig caps</li>
+                    <li>• Lace adhesive &amp; melt band included</li>
+                  </ul>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between gap-3 border-t border-light-outline-variant pt-3">
+                <button type="button" onclick="toggleCompare(&#39;lace-wig&#39;)" data-compare-btn="lace-wig" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant px-4 py-2 font-body text-label-sm text-light-on-surface hover:bg-light-surface-container-low">
+                  <span data-design-text-token="label-sm">Compare</span>
+                </button>
+                <button type="button" onclick="openConsultationModal(&#39;HD Lace Frontal Wig Install&#39;)" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary px-4 py-2 font-body text-label-sm text-light-on-primary hover:bg-light-primary-container">
+                  <span data-design-text-token="label-sm">Book Consultation</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Card 6: Hydration Wash & Go Sculpt -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="natural" class="style-card flex h-full flex-col justify-between rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-5 transition-colors duration-state-change ease-state-change hover:border-light-outline">
+              <div>
+                <div class="mb-4 aspect-[4/3] w-full overflow-hidden rounded-md bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBhM3FHdI-CF4wevb2-AjpMvBM0rMBhCDkFCASt7eFvZvMyOxe-aKd0d-BlMQcQKAyArjizNkvCSkHb7QMggb84c86EiqZdqErqTO75fgVGUBdTo7gf--HmzU40SnebqUDTcKt8PeZGvMHEuyGfjMcuT7ciuE-orliea4RX3uoq1QScoU54B0Q8scXrfWoCosnhnNmoYCAVtCTfu-Ld0PlemYrBRNEuw4PsmgOucqamm7qN8GzW_1iv44k" alt="Hydration Wash and Go Sculpt" class="h-full w-full object-cover">
+                </div>
+                <header class="mb-3 flex items-start justify-between gap-3">
+                  <div>
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Wash &amp; Go Sculpt</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Curl definition · 75 mins</p>
+                  </div>
+                  <span class="shrink-0 font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$85</span>
+                </header>
+                <div class="mb-4 rounded-md bg-light-surface-container-low p-3.5">
+                  <div class="mb-1.5 flex items-center gap-1.5 text-light-on-surface">
+                    <span class="material-symbols-outlined text-body-md text-light-secondary" aria-hidden="true">inventory_2</span>
+                    <span class="font-body text-label-sm" data-design-text-token="label-sm">Materials you will need</span>
+                  </div>
+                  <ul class="space-y-1 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    <li>• Botanical cleanser &amp; flaxseed gel included</li>
+                    <li>• Satin bonnet or pineapple puff band</li>
+                    <li>• Optional: curl-defining brush for home</li>
+                  </ul>
+                </div>
+              </div>
+              <footer class="flex items-center justify-between gap-3 border-t border-light-outline-variant pt-3">
+                <button type="button" onclick="toggleCompare(&#39;wash-and-go&#39;)" data-compare-btn="wash-and-go" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant px-4 py-2 font-body text-label-sm text-light-on-surface hover:bg-light-surface-container-low">
+                  <span data-design-text-token="label-sm">Compare</span>
+                </button>
+                <button type="button" onclick="openConsultationModal(&#39;Hydration Wash &amp; Go Sculpt&#39;)" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary px-4 py-2 font-body text-label-sm text-light-on-primary hover:bg-light-primary-container">
+                  <span data-design-text-token="label-sm">Book Consultation</span>
+                </button>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Side-by-Side Comparison Matrix -->
+      <section id="compare" class="mx-auto max-w-7xl px-4 py-10 md:px-gutter-lg md:py-section">
+        <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Compare hairstyles side by side
+            </h2>
+            <p class="mt-1 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Select up to 3 styles above to compare starting price, chair time, longevity, and materials needed.
+            </p>
+          </div>
+          <span id="compare-count-badge" class="rounded-full bg-light-surface-container px-3.5 py-1.5 font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">
+            2 of 3 selected
+          </span>
+        </div>
+
+        <div class="w-full overflow-x-auto">
+          <!-- COMPONENT: table-standard -->
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-hidden rounded-lg border border-light-outline-variant bg-light-surface-container-lowest">
+            <table id="compare-table" class="w-full border-collapse text-left">
+              <thead class="border-b border-light-outline-variant bg-light-surface-container-low">
+                <tr id="compare-head-row">
+                  <th scope="col" class="w-48 px-5 py-4 font-body text-label-sm text-light-on-surface-variant">
+                    <span data-design-text-token="label-sm">Attribute</span>
+                  </th>
+                  <th scope="col" class="px-5 py-4 font-title text-title-md text-light-on-surface">
+                    <span data-design-text-token="title-md">Boho Knotless Braids</span>
+                  </th>
+                  <th scope="col" class="px-5 py-4 font-title text-title-md text-light-on-surface">
+                    <span data-design-text-token="title-md">Silk Press &amp; Trim</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody id="compare-body" class="divide-y divide-light-outline-variant">
+                <tr>
+                  <td class="px-5 py-3.5 font-body text-label-lg text-light-on-surface-variant"><span data-design-text-token="label-lg">Starting Price</span></td>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-primary tabular-nums"><span data-design-text-token="mono-md">$240</span></td>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-primary tabular-nums"><span data-design-text-token="mono-md">$95</span></td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3.5 font-body text-label-lg text-light-on-surface-variant"><span data-design-text-token="label-lg">Chair Time</span></td>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-on-surface tabular-nums"><span data-design-text-token="mono-md">4.5 hrs</span></td>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-on-surface tabular-nums"><span data-design-text-token="mono-md">90 mins</span></td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3.5 font-body text-label-lg text-light-on-surface-variant"><span data-design-text-token="label-lg">Longevity</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">6–8 weeks</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">2–3 weeks</span></td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3.5 font-body text-label-lg text-light-on-surface-variant"><span data-design-text-token="label-lg">Materials Needed</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">4 packs braiding hair, 2 bundles human curl, gel &amp; mousse</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Included in-studio (bring satin scarf for home)</span></td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3.5 font-body text-label-lg text-light-on-surface-variant"><span data-design-text-token="label-lg">Book</span></td>
+                  <td class="px-5 py-3.5">
+                    <button type="button" onclick="openConsultationModal(&#39;Boho Knotless Braids&#39;)" class="rounded-full bg-light-primary px-4 py-1.5 font-body text-label-sm text-light-on-primary hover:bg-light-primary-container">
+                      <span data-design-text-token="label-sm">Book Consultation</span>
+                    </button>
+                  </td>
+                  <td class="px-5 py-3.5">
+                    <button type="button" onclick="openConsultationModal(&#39;Silk Press &amp; Precision Trim&#39;)" class="rounded-full bg-light-primary px-4 py-1.5 font-body text-label-sm text-light-on-primary hover:bg-light-primary-container">
+                      <span data-design-text-token="label-sm">Book Consultation</span>
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Direct Consultation Section -->
+      <section id="consultation" class="border-t border-light-outline-variant bg-light-surface-container-low">
+        <div class="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-4 py-10 md:grid-cols-12 md:px-gutter-lg md:py-section">
+          <div class="md:col-span-5 flex flex-col justify-center gap-3">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Not sure which style or hair packs to buy?
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Book a complimentary 15-minute consultation. A senior stylist will match your hair texture, confirm exact pack quantities, and lock in your service price.
+            </p>
+          </div>
+
+          <div class="md:col-span-7">
+            <form onsubmit="handleInlineBooking(event)" class="rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-6">
+              <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+                <div>
+                  <label for="inline-name" class="mb-1.5 block font-body text-label-sm text-light-on-surface">Your Name</label>
+                  <input id="inline-name" type="text" required placeholder="Amara Okafor" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+                </div>
+                <div>
+                  <label for="inline-style" class="mb-1.5 block font-body text-label-sm text-light-on-surface">Desired Hairstyle</label>
+                  <select id="inline-style" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+                    <option>Boho Knotless Braids ($240)</option>
+                    <option>Silk Press &amp; Precision Trim ($95)</option>
+                    <option>Copper Balayage &amp; Layers ($210)</option>
+                    <option>Distressed Butterfly Locs ($195)</option>
+                    <option>HD Lace Frontal Wig Install ($175)</option>
+                    <option>Hydration Wash &amp; Go Sculpt ($85)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="inline-format" class="mb-1.5 block font-body text-label-sm text-light-on-surface">Consultation Format</label>
+                  <select id="inline-format" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+                    <option>In-Studio (15 mins · Free)</option>
+                    <option>Video Call (15 mins · Free)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="inline-date" class="mb-1.5 block font-body text-label-sm text-light-on-surface">Preferred Day</label>
+                  <input id="inline-date" type="date" required class="w-full rounded-md border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+                </div>
+              </div>
+              <div class="mt-5 flex flex-wrap items-center justify-between gap-4">
+                <p id="inline-confirmation" class="hidden font-body text-body-md text-light-secondary" role="status"></p>
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="ml-auto inline-flex items-center justify-center gap-2 rounded-full bg-light-primary px-6 py-3 text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                  <span data-design-text-token="label-lg">Reserve Free Consultation</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Floating Bottom Compare Bar -->
+    <div id="compare-bar" class="fixed bottom-4 left-1/2 z-40 -translate-x-1/2 rounded-full border border-light-outline-variant bg-light-inverse-surface px-4 py-2.5 text-light-inverse-on-surface shadow-lg flex items-center gap-3 max-w-[92vw]">
+      <span class="font-body text-label-sm shrink-0" data-design-text-token="label-sm">Comparing:</span>
+      <div id="compare-bar-chips" class="flex items-center gap-2 overflow-x-auto">
+        <span class="inline-flex items-center gap-1 rounded-full bg-light-surface-container-highest px-3 py-1 font-body text-label-sm text-light-on-surface whitespace-nowrap">Boho Knotless</span>
+        <span class="inline-flex items-center gap-1 rounded-full bg-light-surface-container-highest px-3 py-1 font-body text-label-sm text-light-on-surface whitespace-nowrap">Silk Press</span>
+      </div>
+      <a href="#compare" class="shrink-0 rounded-full bg-light-primary px-4 py-1.5 font-body text-label-sm text-light-on-primary hover:bg-light-primary-container whitespace-nowrap">
+        <span data-design-text-token="label-sm">View Table</span>
+      </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface py-8">
+      <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 text-center md:flex-row md:px-gutter-lg md:text-left">
+        <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Atelier Kora Hair Studio</span>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          Tue–Sun · 9:00 AM – 7:00 PM · Transparent pricing &amp; material prep
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Consultation Booking Modal -->
+  <!-- COMPONENT: modal-standard -->
+  <dialog id="consultation-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-standard-01-title" aria-describedby="modal-standard-01-desc modal-standard-01-body" class="w-full max-w-lg rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-6 text-light-on-surface shadow-xl backdrop:bg-light-on-surface/40">
+    <header class="mb-4 flex items-start justify-between gap-4 border-b border-light-outline-variant pb-4">
+      <div>
+        <h2 id="modal-standard-01-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Book a Consultation</h2>
+        <p id="modal-standard-01-desc" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">15-minute hair &amp; material check with a senior stylist.</p>
+      </div>
+      <button type="button" onclick="closeConsultationModal()" aria-label="Close dialog" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-title-md">close</span>
+      </button>
+    </header>
+
+    <form id="modal-standard-01-body" onsubmit="handleModalBooking(event)" class="space-y-4">
+      <div>
+        <label for="modal-style-input" class="mb-1 block font-body text-label-sm text-light-on-surface">Selected Style</label>
+        <input id="modal-style-input" type="text" readonly class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-3.5 py-2.5 font-body text-body-md text-light-on-surface">
+      </div>
+      <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <div>
+          <label for="modal-name" class="mb-1 block font-body text-label-sm text-light-on-surface">Full Name</label>
+          <input id="modal-name" type="text" required placeholder="Your name" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+        </div>
+        <div>
+          <label for="modal-phone" class="mb-1 block font-body text-label-sm text-light-on-surface">Phone or Email</label>
+          <input id="modal-phone" type="text" required placeholder="(555) 234-5678" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none">
+        </div>
+      </div>
+      <p id="modal-confirmation" class="hidden font-body text-body-md text-light-secondary" role="status"></p>
+
+      <footer class="flex items-center justify-end gap-3 border-t border-light-outline-variant pt-4">
+        <button type="button" onclick="closeConsultationModal()" class="rounded-full border border-light-outline-variant px-5 py-2.5 font-body text-label-lg text-light-on-surface hover:bg-light-surface-container-low">
+          <span data-design-text-token="label-lg">Cancel</span>
+        </button>
+        <button type="submit" class="rounded-full bg-light-primary px-6 py-2.5 font-body text-label-lg text-light-on-primary hover:bg-light-primary-container">
+          <span data-design-text-token="label-lg">Confirm Consultation</span>
+        </button>
+      </footer>
+    </form>
+  </dialog>
+
+  <script>
+    const STYLES = {
+      'boho-knotless': {
+        name: 'Boho Knotless Braids',
+        short: 'Boho Knotless',
+        price: '$240',
+        time: '4.5 hrs',
+        longevity: '6–8 weeks',
+        materials: '4 packs braiding hair (24"), 2 bundles human curl, gel & mousse'
+      },
+      'silk-press': {
+        name: 'Silk Press & Precision Trim',
+        short: 'Silk Press',
+        price: '$95',
+        time: '90 mins',
+        longevity: '2–3 weeks',
+        materials: 'Included in-studio (bring satin wrap scarf)'
+      },
+      'copper-balayage': {
+        name: 'Copper Balayage & Layers',
+        short: 'Copper Balayage',
+        price: '$210',
+        time: '3 hrs',
+        longevity: '10–12 weeks',
+        materials: 'Bond builder & gloss included (bring 2 inspo photos)'
+      },
+      'butterfly-locs': {
+        name: 'Distressed Butterfly Locs',
+        short: 'Butterfly Locs',
+        price: '$195',
+        time: '3.5 hrs',
+        longevity: '5–7 weeks',
+        materials: '6 packs water wave crochet (18"), 2 packs braiding hair, edge control'
+      },
+      'lace-wig': {
+        name: 'HD Lace Frontal Wig Install',
+        short: 'HD Lace Wig',
+        price: '$175',
+        time: '2.5 hrs',
+        longevity: '3–4 weeks',
+        materials: '13x4 or 13x6 HD lace wig + 2 nylon wig caps (glue included)'
+      },
+      'wash-and-go': {
+        name: 'Hydration Wash & Go Sculpt',
+        short: 'Wash & Go',
+        price: '$85',
+        time: '75 mins',
+        longevity: '5–7 days',
+        materials: 'Included in-studio (bring satin bonnet)'
+      }
+    };
+
+    let selectedCompare = ['boho-knotless', 'silk-press'];
+
+    function filterStyles(category, btn) {
+      document.querySelectorAll('.filter-chip').forEach((chip) => {
+        const isActive = chip === btn;
+        chip.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        chip.className = isActive
+          ? 'filter-chip inline-flex items-center gap-1.5 rounded-full bg-light-primary px-4 py-2 text-light-on-primary font-body text-label-sm transition-colors duration-state-change ease-state-change'
+          : 'filter-chip inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2 text-light-on-surface font-body text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container';
+      });
+
+      document.querySelectorAll('.style-card').forEach((card) => {
+        const show = category === 'all' || card.dataset.category === category;
+        card.classList.toggle('hidden', !show);
+      });
+    }
+
+    function toggleCompare(id) {
+      const idx = selectedCompare.indexOf(id);
+      if (idx > -1) {
+        if (selectedCompare.length > 1) selectedCompare.splice(idx, 1);
+      } else {
+        if (selectedCompare.length >= 3) selectedCompare.shift();
+        selectedCompare.push(id);
+      }
+      renderCompare();
+    }
+
+    function renderCompare() {
+      const headRow = document.getElementById('compare-head-row');
+      const body = document.getElementById('compare-body');
+      const badge = document.getElementById('compare-count-badge');
+      const barChips = document.getElementById('compare-bar-chips');
+
+      badge.textContent = `${selectedCompare.length} of 3 selected`;
+
+      headRow.innerHTML = `<th scope="col" class="w-48 px-5 py-4 font-body text-label-sm text-light-on-surface-variant"><span data-design-text-token="label-sm">Attribute</span></th>` +
+        selectedCompare.map((id) => `<th scope="col" class="px-5 py-4 font-title text-title-md text-light-on-surface"><span data-design-text-token="title-md">${STYLES[id].name}</span></th>`).join('');
+
+      const rows = [
+        { label: 'Starting Price', key: 'price', cls: 'font-mono text-mono-md text-light-primary tabular-nums' },
+        { label: 'Chair Time', key: 'time', cls: 'font-mono text-mono-md text-light-on-surface tabular-nums' },
+        { label: 'Longevity', key: 'longevity', cls: 'font-body text-body-md text-light-on-surface' },
+        { label: 'Materials Needed', key: 'materials', cls: 'font-body text-body-md text-light-on-surface' }
+      ];
+
+      body.innerHTML = rows.map((r) => `
+        <tr>
+          <td class="px-5 py-3.5 font-body text-label-lg text-light-on-surface-variant"><span data-design-text-token="label-lg">${r.label}</span></td>
+          ${selectedCompare.map((id) => `<td class="px-5 py-3.5 ${r.cls}"><span>${STYLES[id][r.key]}</span></td>`).join('')}
+        </tr>
+      `).join('') + `
+        <tr>
+          <td class="px-5 py-3.5 font-body text-label-lg text-light-on-surface-variant"><span data-design-text-token="label-lg">Book</span></td>
+          ${selectedCompare.map((id) => `
+            <td class="px-5 py-3.5">
+              <button type="button" onclick="openConsultationModal('${STYLES[id].name}')" class="rounded-full bg-light-primary px-4 py-1.5 font-body text-label-sm text-light-on-primary hover:bg-light-primary-container">
+                <span data-design-text-token="label-sm">Book Consultation</span>
+              </button>
+            </td>
+          `).join('')}
+        </tr>
+      `;
+
+      barChips.innerHTML = selectedCompare.map((id) => `
+        <span class="inline-flex items-center gap-1 rounded-full bg-light-surface-container-highest px-3 py-1 font-body text-label-sm text-light-on-surface whitespace-nowrap">${STYLES[id].short}</span>
+      `).join('');
+
+      document.querySelectorAll('[data-compare-btn]').forEach((btn) => {
+        const active = selectedCompare.includes(btn.dataset.compareBtn);
+        btn.classList.toggle('bg-light-secondary-container', active);
+        btn.classList.toggle('text-light-on-secondary-container', active);
+      });
+    }
+
+    function openConsultationModal(styleName) {
+      const dialog = document.getElementById('consultation-modal');
+      document.getElementById('modal-style-input').value = styleName;
+      document.getElementById('modal-confirmation').classList.add('hidden');
+      if (dialog && typeof dialog.showModal === 'function') {
+        dialog.showModal();
+      }
+    }
+
+    function closeConsultationModal() {
+      const dialog = document.getElementById('consultation-modal');
+      if (dialog && typeof dialog.close === 'function') {
+        dialog.close();
+      }
+    }
+
+    function handleModalBooking(e) {
+      e.preventDefault();
+      const conf = document.getElementById('modal-confirmation');
+      const style = document.getElementById('modal-style-input').value;
+      conf.textContent = `Consultation reserved for ${style}. We will send your prep checklist shortly.`;
+      conf.classList.remove('hidden');
+    }
+
+    function handleInlineBooking(e) {
+      e.preventDefault();
+      const conf = document.getElementById('inline-confirmation');
+      const style = document.getElementById('inline-style').value;
+      conf.textContent = `Consultation reserved for ${style}.`;
+      conf.classList.remove('hidden');
+    }
+
+    renderCompare();
+  </script>
+
+
+</body></html>
